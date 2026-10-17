@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Cà Phê Đen Đá",
+        "desc": "Đậm đà, mạnh mẽ giúp bạn tỉnh táo suốt ngày dài.",
+        "price": 25000,
+        "image": "https://images.unsplash.com/photo-1572286258217-156372551a14?w=500&q=80"
+    },
+    {
+        "id": 2,
+        "name": "Bạc Xỉu",
+        "desc": "Sự kết hợp hoàn hảo giữa sữa và cà phê nhẹ nhàng.",
+        "price": 30000,
+        "image": "https://images.unsplash.com/photo-1558562805-4bf628173af5?w=500&q=80"
+    },
+    {
+        "id": 3,
+        "name": "Cold Brew Mộc",
+        "desc": "Cà phê ủ lạnh, thơm nhẹ hương hoa trái cây.",
+        "price": 45000,
+        "image": "https://images.unsplash.com/photo-1461023058943-0708e5cc694f?w=500&q=80"
+    },
+    {
+        "id": 4,
+        "name": "Trà Đào Cam Sả",
+        "desc": "Thanh mát, giải nhiệt cho mùa hè oi ả.",
+        "price": 40000,
+        "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=80"
+    }
+]

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đồng Giá Siêu Hời - UFC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .page-hero {
+            background: linear-gradient(135deg, #ffb347 0%, #ff6b81 100%);
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .page-hero h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.4rem;
+            margin: 0 0 12px;
+            font-weight: 700;
+        }
+
+        .page-hero p {
+            margin: 0;
+            font-size: 1.05rem;
+            opacity: 0.92;
+        }
+
+        .page-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px 70px;
+        }
+
+        .page-content h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.5rem;
+            color: var(--dark-color);
+            border-left: 5px solid var(--primary-color);
+            padding-left: 14px;
+            margin-bottom: 24px;
+        }
+
+        .deal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .deal-item {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 22px 18px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.2s ease;
+        }
+
+        .deal-item:hover {
+            transform: translateY(-4px);
+        }
+
+        .deal-item i {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .deal-item h3 {
+            margin: 0 0 8px;
+            font-size: 1.05rem;
+            color: var(--dark-color);
+        }
+
+        .deal-item .price {
+            display: block;
+            font-weight: 700;
+            font-size: 1.35rem;
+            color: var(--primary-dark);
+        }
+
+        .deal-note {
+            margin-top: 28px;
+            font-size: 0.92rem;
+            color: var(--muted-dark);
+            line-height: 1.7;
+        }
+
+        @media (max-width: 576px) {
+            .page-hero h1 {
+                font-size: 1.7rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="../index.html" class="logo">🍗 UFC</a>
+        <div class="nav-actions">
+            <a href="../index.html" class="btn btn-outline">Về trang chủ</a>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <h1><i class="fa-solid fa-tags"></i> Đồng Giá Siêu Hời</h1>
+        <p>Một mức giá — nhiều lựa chọn hấp dẫn</p>
+    </section>
+
+    <main class="page-content">
+        <h2>Menu Đồng Giá</h2>
+        <div class="deal-grid">
+            <div class="deal-item">
+                <i class="fa-solid fa-burger"></i>
+                <h3>Burger Gà</h3>
+                <span class="price">39.000đ</span>
+            </div>
+            <div class="deal-item">
+                <i class="fa-solid fa-drumstick-bite"></i>
+                <h3>1 Miếng Gà</h3>
+                <span class="price">39.000đ</span>
+            </div>
+            <div class="deal-item">
+                <i class="fa-solid fa-mug-hot"></i>
+                <h3>Nước Ngọt</h3>
+                <span class="price">39.000đ</span>
+            </div>
+            <div class="deal-item">
+                <i class="fa-solid fa-ice-cream"></i>
+                <h3>Kem Tươi</h3>
+                <span class="price">39.000đ</span>
+            </div>
+            <div class="deal-item">
+                <i class="fa-solid fa-fish"></i>
+                <h3>Gà Viên Chiên</h3>
+                <span class="price">39.000đ</span>
+            </div>
+            <div class="deal-item">
+                <i class="fa-solid fa-cheese"></i>
+                <h3>Phô Mai Que</h3>
+                <span class="price">39.000đ</span>
+            </div>
+            <div class="deal-item">
+                <i class="fa-solid fa-mug-saucer"></i>
+                <h3>Trà Đào Cam Sả</h3>
+                <span class="price">39.000đ</span>
+            </div>
+        </div>
+        <p class="deal-note">Chương trình áp dụng trong khung giờ vàng 14:00 – 17:00 mỗi ngày. Số lượng có hạn.</p>
+    </main>
+
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <div class="copyright">Copyright © 2026 UFC Vietnam</div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
