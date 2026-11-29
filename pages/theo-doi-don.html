@@ -14,30 +14,32 @@
 </head>
 
 <body>
-    <header class="navbar">
-        <a href="./index.html" class="logo">�Y�- UFC</a>
+    <header class="navbar navbar--compact">
+        <a href="../index.html" class="logo">🍗 UFC</a>
         <div class="nav-actions">
-            <a href="./index.html" class="btn btn-outline">Về trang chủ</a>
+            <a href="../index.html" class="btn btn-outline">Về trang chủ</a>
+            <button id="menuBtn" class="menu-btn" aria-label="Mở menu"><i class="fa-solid fa-bars"></i></button>
+            <div id="navMenu" class="nav-menu"></div>
         </div>
     </header>
 
     <main class="container">
         <h2 style="margin-top: 30px;"><i class="fa-solid fa-motorcycle"></i> Theo Dõi Đơn Hàng</h2>
-        <p>Nhập mã �'ơn hàng �'�f ki�fm tra trạng thái giao hàng của bạn.</p>
-        <p>Mọi thắc mắc về �'ơn hàng, vui lòng gọi hotline 1900 xxxx.</p>
+        <p>Nhập mã đơn hàng để kiểm tra trạng thái giao hàng của bạn.</p>
+        <p>Mọi thắc mắc về đơn hàng, vui lòng gọi hotline 1900 xxxx.</p>
 
         <form style="margin-top: 20px; max-width: 400px;">
-            <label for="orderCode">Mã �'ơn hàng</label>
+            <label for="orderCode">Mã đơn hàng</label>
             <input type="text" id="orderCode" class="form-control" placeholder="VD: UFC123456" style="margin: 8px 0 12px;">
-            <button type="submit" class="btn btn-primary">Ki�fm tra</button>
+            <button type="submit" class="btn btn-primary">Kiểm tra</button>
         </form>
 
         <h3 style="margin-top: 28px;">Các Trạng Thái Đơn Hàng</h3>
         <ul>
-            <li><strong>Đã tiếp nhận</strong> �?" Nhà hàng �'ã nhận �'ơn của bạn.</li>
-            <li><strong>Đang chuẩn b�<</strong> �?" Bếp �'ang chế biến món �fn.</li>
-            <li><strong>Đang giao</strong> �?" Tài xế �'ang trên �'ường t�>i bạn.</li>
-            <li><strong>Hoàn tất</strong> �?" Đơn �'ã �'ược giao thành công.</li>
+            <li><strong>Đã tiếp nhận</strong> – Nhà hàng đã nhận đơn của bạn.</li>
+            <li><strong>Đang chuẩn bị</strong> – Bếp đang chế biến món ăn.</li>
+            <li><strong>Đang giao</strong> – Tài xế đang trên đường tới bạn.</li>
+            <li><strong>Hoàn tất</strong> – Đơn đã được giao thành công.</li>
         </ul>
     </main>
 
@@ -48,6 +50,7 @@
             </div>
         </div>
     </footer>
+    <script type="module" src="../js/subpage.js"></script>
 </body>
 
 </html>

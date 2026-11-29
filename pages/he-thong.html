@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>H�? Th�'ng Nhà Hàng - UFC</title>
+    <title>Hệ Thống Nhà Hàng - UFC</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -14,51 +14,53 @@
 </head>
 
 <body>
-    <header class="navbar">
-        <a href="./index.html" class="logo">�Y�- UFC</a>
+    <header class="navbar navbar--compact">
+        <a href="../index.html" class="logo">🍗 UFC</a>
         <div class="nav-actions">
-            <a href="./index.html" class="btn btn-outline">Về trang chủ</a>
+            <a href="../index.html" class="btn btn-outline">Về trang chủ</a>
+            <button id="menuBtn" class="menu-btn" aria-label="Mở menu"><i class="fa-solid fa-bars"></i></button>
+            <div id="navMenu" class="nav-menu"></div>
         </div>
     </header>
 
     <main class="container">
-        <h2 style="margin-top: 30px;"><i class="fa-solid fa-store"></i> H�? Th�'ng Nhà Hàng</h2>
-        <p>Danh sách nhà hàng UFC trên toàn qu�'c v�>i �'�<a ch�? và giờ m�Y cửa.</p>
-        <p>Tìm chi nhánh gần bạn nhất �'�f ghé th�fm hoặc �'ặt mang �'i.</p>
+        <h2 style="margin-top: 30px;"><i class="fa-solid fa-store"></i> Hệ Thống Nhà Hàng</h2>
+        <p>Danh sách nhà hàng UFC trên toàn quốc với địa chỉ và giờ mở cửa.</p>
+        <p>Tìm chi nhánh gần bạn nhất để ghé thăm hoặc đặt mang đi.</p>
 
         <table class="table table-bordered" style="margin-top: 20px; background: #fff;">
             <thead>
                 <tr>
                     <th>Chi nhánh</th>
-                    <th>Đ�<a ch�?</th>
-                    <th>Giờ m�Y cửa</th>
+                    <th>Địa chỉ</th>
+                    <th>Giờ mở cửa</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
                     <td>UFC Quận 1</td>
-                    <td>123 Nguy�.n V�fn Cừ, Quận 1, TP.HCM</td>
-                    <td>08:00 �?" 22:00</td>
+                    <td>123 Nguyễn Văn Cừ, Quận 1, TP.HCM</td>
+                    <td>08:00 – 22:00</td>
                 </tr>
                 <tr>
                     <td>UFC Quận 7</td>
-                    <td>45 Nguy�.n Th�< Thập, Quận 7, TP.HCM</td>
-                    <td>08:00 �?" 22:30</td>
+                    <td>45 Nguyễn Thị Thập, Quận 7, TP.HCM</td>
+                    <td>08:00 – 22:30</td>
                 </tr>
                 <tr>
-                    <td>UFC Hà N�Ti</td>
-                    <td>78 Trần Duy Hưng, Cầu Giấy, Hà N�Ti</td>
-                    <td>08:00 �?" 22:00</td>
+                    <td>UFC Hà Nội</td>
+                    <td>78 Trần Duy Hưng, Cầu Giấy, Hà Nội</td>
+                    <td>08:00 – 22:00</td>
                 </tr>
                 <tr>
                     <td>UFC Đà Nẵng</td>
-                    <td>200 Nguy�.n V�fn Linh, Hải Châu, Đà Nẵng</td>
-                    <td>09:00 �?" 22:00</td>
+                    <td>200 Nguyễn Văn Linh, Hải Châu, Đà Nẵng</td>
+                    <td>09:00 – 22:00</td>
                 </tr>
                 <tr>
                     <td>UFC Cần Thơ</td>
                     <td>15 Hòa Bình, Ninh Kiều, Cần Thơ</td>
-                    <td>09:00 �?" 21:30</td>
+                    <td>09:00 – 21:30</td>
                 </tr>
             </tbody>
         </table>
@@ -71,6 +73,7 @@
             </div>
         </div>
     </footer>
+    <script type="module" src="../js/subpage.js"></script>
 </body>
 
 </html>

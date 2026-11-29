@@ -1,14 +1,14 @@
 import { categories } from './categories.js';
 
 const CART_KEY = 'codecoffee_cart';
-const cartCountEl = document.getElementById('cartCount');
 
 export function getCart() {
     return JSON.parse(localStorage.getItem(CART_KEY) || '[]');
 }
 
 export function updateCartCount() {
-    cartCountEl.textContent = getCart().length;
+    const cartCountEl = document.getElementById('cartCount');
+    if (cartCountEl) cartCountEl.textContent = getCart().length;
 }
 
 export function addToCart(name, price) {
